@@ -1,0 +1,1 @@
+{"title": "RPE w.r.t. translation part (m)\nfor delta = 10.0 (m) using all pairs\n(with SE(3) Umeyama alignment)", "ref_name": "results/gt-tum.txt", "est_name": "results/keble02_4/keble02_tum_4.txt", "label": "RPE (m)"}
