@@ -1,0 +1,5 @@
+# order: [qx, qy, qz, qw, x, y, z], sensor -> base
+# lidar: T_base_lidar from sensor.yaml
+extrinsic_lidar2base_quat_xyzw_xyz: [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.124]
+# imu: T_base_lidar * inverse(T_cam_lidar) * T_cam_imu (front camera)
+extrinsic_imu2base_quat_xyzw_xyz: [0.001879, 0.000645, 0.701199, 0.712962, -0.0158, 0.00106, 0.03942]
