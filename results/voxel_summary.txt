@@ -1,0 +1,90 @@
+===== voxel 0.5: ./voxel_0.5_0
+voxel_size: 0.5
+3006 ./voxel_0.5_0/voxel_0.5_tum_0.txt
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.275998
+      mean	0.048492
+    median	0.044670
+       min	0.003108
+      rmse	0.055391
+       sse	6.808331
+       std	0.026771
+
+RPE w.r.t. translation part (m)
+for delta = 10.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.399563
+      mean	0.069695
+    median	0.060323
+       min	0.002260
+      rmse	0.082179
+       sse	14.134840
+       std	0.043544
+
+[offline_node-1] RKO LIO Offline Node took 117.16 seconds.
+[offline_node-1] 		Average time: 30.78 ms
+[offline_node-1] 		Average time: 1.49 ms
+[offline_node-1] 		Average time: 36.35 ms
+===== voxel 1.0: ./voxel_1.0_0
+voxel_size: 1
+3006 ./voxel_1.0_0/voxel_1.0_tum_0.txt
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.296611
+      mean	0.079027
+    median	0.069241
+       min	0.005284
+      rmse	0.090139
+       sse	18.029647
+       std	0.043357
+
+RPE w.r.t. translation part (m)
+for delta = 10.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.437497
+      mean	0.091164
+    median	0.078418
+       min	0.006290
+      rmse	0.107200
+       sse	24.144474
+       std	0.056401
+
+[offline_node-1] RKO LIO Offline Node took 48.072 seconds.
+[offline_node-1] 		Average time: 7.56 ms
+[offline_node-1] 		Average time: 1.61 ms
+[offline_node-1] 		Average time: 11.84 ms
+===== voxel 2.0: ./voxel_2.0_0
+voxel_size: 2
+3006 ./voxel_2.0_0/voxel_2.0_tum_0.txt
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	22.460343
+      mean	10.611771
+    median	11.274370
+       min	1.026560
+      rmse	12.373470
+       sse	339735.016694
+       std	6.363417
+
+RPE w.r.t. translation part (m)
+for delta = 10.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	10.505347
+      mean	0.612016
+    median	0.140432
+       min	0.008217
+      rmse	1.751917
+       sse	6442.278136
+       std	1.641539
+
+[offline_node-1] RKO LIO Offline Node took 38.0141 seconds.
+[offline_node-1] 		Average time: 1.57 ms
+[offline_node-1] 		Average time: 1.54 ms
+[offline_node-1] 		Average time: 5.13 ms

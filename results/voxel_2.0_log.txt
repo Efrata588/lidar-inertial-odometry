@@ -1,0 +1,91 @@
+[INFO] [launch]: All log files can be found below /home/ephra/.ros/log/2026-12-28-21-32-31-026068-DESKTOP-IL5QFGL-26410
+[INFO] [launch]: Default logging verbosity is set to INFO
+
+========================================
+
+Using Launch configuration:
+
+extrinsic_lidar2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 1.0
+- 0.0
+- 0.0
+- 0.0
+- 0.124
+extrinsic_imu2base_quat_xyzw_xyz:
+- 0.001879
+- 0.000645
+- 0.701199
+- 0.712962
+- -0.0158
+- 0.00106
+- 0.03942
+imu_topic: /alphasense_driver_ros/imu
+lidar_topic: /hesai/pandar
+autodetect: false
+base_frame: base
+voxel_size: 2.0
+mode: offline
+config_file: /home/ephra/lidar-inertial-odometry/config/keble02.yaml
+dump_results: true
+results_dir: /home/ephra/lidar-inertial-odometry/results
+run_name: voxel_2.0
+rviz: false
+bag_path: /home/ephra/datasets/oxford_spires/keble02_ros2
+
+========================================
+
+[INFO] [offline_node-1]: process started with pid [26434]
+[offline_node-1] [0m[INFO] [1798482751.216380739] [rko_lio_offline_node]: Parsed imu extrinsic as: -0.0116661  0.0132051  0.0393978 0.00416467  0.0014296    1.55416[0m
+[offline_node-1] [0m[INFO] [1798482751.216763402] [rko_lio_offline_node]: Parsed lidar extrinsic as:       0       0   0.124       0       0 3.14159[0m
+[offline_node-1] [0m[INFO] [1798482751.216817455] [rko_lio_offline_node]: Subscribed to IMU: /alphasense_driver_ros/imu and LiDAR: /hesai/pandar. Max number of threads: 1. Publishing odometry to rko_lio/odom ( odom ) and acceleration estimates to rko_lio/lidar_acceleration. Deskewing is enabled.[0m
+[offline_node-1] [0m[INFO] [1798482751.216897814] [rko_lio_offline_node]: RKO LIO Node is up![0m
+[offline_node-1] [0m[INFO] [1798482751.220993835] [rko_lio_offline_node]: Loading /tf_static into the tf buffer[0m
+[offline_node-1] [0m[INFO] [1798482751.229417663] [rosbag2_storage]: Opened database '/home/ephra/datasets/oxford_spires/keble02_ros2/keble02_ros2.db3' for READ_ONLY.[0m
+[offline_node-1] [0m[INFO] [1798482752.220383013] [rosbag2_storage]: Opened database '/home/ephra/datasets/oxford_spires/keble02_ros2/keble02_ros2.db3' for READ_ONLY.[0m
+[offline_node-1] [0m[INFO] [1798482752.220736168] [rosbag2_storage]: Opened database '/home/ephra/datasets/oxford_spires/keble02_ros2/keble02_ros2.db3' for READ_ONLY.[0m
+[offline_node-1] [0m[INFO] [1798482752.221776404] [rko_lio_offline_node]: Bag reader initialized with total message count: 122872[0m
+[offline_node-1] [0m[INFO] [1798482752.327793739] [rko_lio_offline_node]: Parsed the IMU frame id as: imu_sensor_frame[0m
+[offline_node-1] [0m[INFO] [1798482752.344397725] [rko_lio_offline_node]: Parsed the LiDAR frame id as: pandar[0m
+[offline_node-1] [33m[WARN] [1798482752.347056972] [rko_lio_offline_node]: Skipping IMU, waiting for first LiDAR message.[0m
+[offline_node-1] [0m[INFO] [1798482752.351035813] [rko_lio_offline_node]: Odometry map frame initialized with first lidar scan.[0m
+[offline_node-1] [33m[WARN] [1798482768.268817128] [rko_lio_offline_node]: Lidar buffer size: 5, max_lidar_buffer_size: 10, throttling the bag reading thread as it's too fast.
+[offline_node-1] [0m
+[offline_node-1] [0m[INFO] [1798482789.154013872] [rko_lio_offline_node]: Poses written to /home/ephra/lidar-inertial-odometry/results/voxel_2.0_0/voxel_2.0_tum_0.txt[0m
+[offline_node-1] 
+[offline_node-1] >>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+[offline_node-1] This error state is being overwritten:
+[offline_node-1] 
+[offline_node-1]   'Handle's typesupport identifier (rosidl_typesupport_cpp) is not supported by this library, at ./src/type_support_dispatch.hpp:111'
+[offline_node-1] 
+[offline_node-1] with this new error message:
+[offline_node-1] 
+[offline_node-1]   'publisher's context is invalid, at ./src/rcl/publisher.c:389'
+[offline_node-1] 
+[offline_node-1] rcutils_reset_error() should be called after error handling to avoid this.
+[offline_node-1] <<<
+[offline_node-1] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[offline_node-1] [0m[INFO] [1798482789.154365705] [rko_lio_offline_node]: Configuration written to /home/ephra/lidar-inertial-odometry/results/voxel_2.0_0/config.yaml[0m
+[offline_node-1] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[offline_node-1] RKO LIO Offline Node took 38.0141 seconds.
+[offline_node-1] Profiling results
+[offline_node-1] 	ICP:
+[offline_node-1] 		Execution count: 3005
+[offline_node-1] 		Average time: 1.57 ms
+[offline_node-1] 		Std. dev. time: 1.06 ms
+[offline_node-1] 		Average frequency: 636.63Hz
+[offline_node-1] 		Max (worst-case) frequency: 130.04Hz
+[offline_node-1] 	Deskew:
+[offline_node-1] 		Execution count: 3005
+[offline_node-1] 		Average time: 1.54 ms
+[offline_node-1] 		Std. dev. time: 0.37 ms
+[offline_node-1] 		Average frequency: 647.28Hz
+[offline_node-1] 		Max (worst-case) frequency: 173.11Hz
+[offline_node-1] 	ROS Registration Loop:
+[offline_node-1] 		Execution count: 3007
+[offline_node-1] 		Average time: 5.13 ms
+[offline_node-1] 		Std. dev. time: 1.21 ms
+[offline_node-1] 		Average frequency: 195.09Hz
+[offline_node-1] 		Max (worst-case) frequency: 73.66Hz
+[INFO] [offline_node-1]: process has finished cleanly [pid 26434]
